@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mohammad Umair
 
-<!--
-**mohammad-umair32/mohammad-umair32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Entry-level frontend developer (fresher) from Kurla, Mumbai. BSc IT (2025, 9.35 CGPA), now in the second year of my MSc IT — college runs on weekends if I'm working, so I'm available full-time and can join immediately.
 
-Here are some ideas to get you started:
+I build with **React and JavaScript** first, with Node.js, Express, MongoDB and PostgreSQL as supporting skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+- **Forever** — e-commerce store built with React, with user/admin panels, JWT auth, Cloudinary image uploads, and Razorpay/Stripe payments. Live: https://forever-frontend-theta-two.vercel.app
+
+## Also built while exploring
+- **Expense Tracker** — Express API with Neon PostgreSQL, Clerk auth and Upstash Redis.
+- **Recipe Finder** — Express with Neon PostgreSQL and Drizzle ORM, deployed on Render.
+
+## Training
+- On-Job Training, Web Development — Hertzsoft Technologies (Jun–Aug 2026)
+- Virtual Internship — Codeveda Technologies (Aug–Sep 2025)
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/mohammad-umair-18a929363
+- Email: mohammad.umair.3210@gmail.com
